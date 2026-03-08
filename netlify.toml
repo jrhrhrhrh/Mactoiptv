@@ -1,0 +1,7 @@
+[build]
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/playlist"
+  to = "/.netlify/functions/playlist"
+  status = 200
